@@ -1,0 +1,10 @@
+{
+	"id": "hyena-pull",
+	"name": "Hyena Pull",
+	"version": "0.1.0",
+	"minAppVersion": "1.4.0",
+	"description": "Pull-only one-way sync from a GitHub repository into the vault. Never pushes, commits, or writes back to GitHub.",
+	"author": "kna1967",
+	"authorUrl": "",
+	"isDesktopOnly": false
+}
